@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-gif-search/static/css/main.22ff1e35.css",
+    "main.js": "/react-gif-search/static/js/main.5bd11335.js",
+    "index.html": "/react-gif-search/index.html",
+    "main.22ff1e35.css.map": "/react-gif-search/static/css/main.22ff1e35.css.map",
+    "main.5bd11335.js.map": "/react-gif-search/static/js/main.5bd11335.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.22ff1e35.css",
+    "static/js/main.5bd11335.js"
+  ]
+}
